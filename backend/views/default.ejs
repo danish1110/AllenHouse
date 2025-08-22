@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+
+  <body>
+    <hr color="navy" size="5px" />
+    <h1 align="center">Application Default Page</h1>
+    <h3 align="right"> Welcome <%= name %>
+    </h3>
+    <h3 align="right"> Welcome <%- name %></h3>
+    <hr color="navy" size="5px" />
+    <!-- <%= msg %>
+      <%- msg %>
+        <% msg %> -->
+
+    <% if(isValid) { %>
+
+      <h4>Welcome <%= name %>
+      </h4>
+      <p style="background-color: aqua;padding: 20px;">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maxime quibusdam quod perspiciatis id ut voluptas
+        nemo praesentium quia fugiat vero minima vitae repellendus repudiandae consectetur, ab placeat quis ipsam sunt!
+      </p>
+
+      <% } else { %>
+
+        <h4>Welcome Guest
+        </h4>
+        <p style="background-color:red; color:white ;padding: 20px;">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maxime quibusdam quod perspiciatis id ut voluptas
+          nemo praesentium quia fugiat vero minima vitae repellendus repudiandae consectetur, ab placeat quis ipsam
+          sunt!
+        </p>
+
+        <% } %>
+
+
+
+  </body>
+
+</html>
